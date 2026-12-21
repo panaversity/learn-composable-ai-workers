@@ -24,6 +24,8 @@ The main objective of the Academy's Parts II and III is to build **vertical AI W
 
 ## Acting in the world
 
+In the three layers of AI product that OpenAI and Anthropic both ship (December 2026), this section is the **hands-on** layer: OpenAI's [Skydive](https://openai.com/index/meet-skydive/) operates a person's own desktop and Anthropic's [Claude in Chrome](https://claude.com/chrome) works in a person's own Chrome, both signed in as that person (checked 21 December 2026). Your worker gets its own browser and computer instead (step 9), so the rows below that act on a person's own machine stay out on purpose.
+
 | Brick not built | What Duet and Dots document | Why we left it out | Where it would plug in |
 | --- | --- | --- | --- |
 | **A person's own computer** | Local files, apps and commands: limited in Duet (Mac, approved apps and folders), documented in Dots through its desktop app | It puts the worker on a machine the company doesn't control, beside a person's own keys and files | A second computer adapter behind the computer contract (step 9), with its own allow-list of folders and apps and an approval for every action |

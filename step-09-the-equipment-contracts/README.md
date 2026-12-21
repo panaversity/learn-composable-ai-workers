@@ -45,6 +45,20 @@ Part II gave your worker its own equipment: a browser on Cloudflare's Browser Ru
 
 ## Why this step matters
 
+**This is layer 3 of the three product layers, hands-on.** As of December 2026, OpenAI and Anthropic ship the same three layers: chat (ChatGPT, Claude), proactive (Dots, Claude Duet) and hands-on, where the AI works a computer or browser for you. The hands-on reference products are OpenAI's [Skydive](https://openai.com/index/meet-skydive/), which operates a person's Mac or Windows desktop by voice or text, and Anthropic's [Claude in Chrome](https://claude.com/chrome), which reads, clicks and fills forms in a person's own Chrome. Both act as that person and ask before what matters, such as sending a message or a purchase. Your browser and computer bricks give the same reach to a worker, not a person: the worker's own browser and its own computer, behind contracts any runtime can meet, signed in as the worker, never as anyone on the team. That is the point of this step's contracts. Its own computer is the boundary of where the worker runs; its own identity and scoped credentials are the boundary of what it may do; its audit records make it accountable. It needs all three.
+
+**Acts as you, or acts as itself.** Skydive and Claude in Chrome act as you; the worker you build acts as itself:
+
+| A personal hands-on assistant | A governed business AI Worker |
+| --- | --- |
+| Uses your browser or computer | Has its own browser and computer to run in |
+| Acts under your identity, signed in as you | Has its own worker identity |
+| Uses the access you have | Has authority with clear, written limits |
+| Helps you personally | Holds a defined role in the business |
+| You watch what it does | A named human owner answers for its work |
+
+<img src="../assets/three-layers-of-ai.png" alt="The Three Layers of AI Products, and the Next One. Layer 1, Chat (ChatGPT, Claude): it answers, runs tasks on a cloud computer or on your own files through the desktop app, and hands back artifacts; you start the work. Layer 2, Proactive (OpenAI Dots, Claude Duet): it comes to you first; you set standing rules and approve what matters. Layer 3, Hands-on (OpenAI Skydive, Claude in Chrome): it works a computer or browser for you, signed in as you; you approve the actions that matter. Layer 4, Physical, a dashed forecast for 2027 (Anthropic's Model Hardware Standard, in research preview): it senses and acts in the physical world; you set the limits, and only a person can restart a machine after a stop. Each layer lists the book chapters and Panaversity bootcamps that teach it. Along the bottom: in every layer, people set the limits, AI acts within them, and people stay accountable." width="100%">
+
 A browser is the most powerful tool you will give a worker and the easiest to misuse. It reaches anything with a URL, it reads text that anyone can write, and it can press buttons that move money or change records. An ambient worker uses it with nobody watching. So the question is not whether the model is clever enough to browse; it is whether the worker is built so that a page can't change its orders, a session can't carry one company's sign-in into another's, a restart can't submit a form twice, and a submit can't happen without the same approval a payment needs. Those are contracts and rails, and they work the same whichever runtime drives the browser.
 
 A worker that can only call tools is limited to what someone wrapped as a tool; a worker that can write and run code can do almost any desk job, and can do almost any damage. The answer isn't to keep it away from computers but to give it one built like a brick: outside the runtime, one per company, with nothing on it the duty doesn't need, and nothing leaving it except through the door. The economics matter just as much. A machine per worker that runs all day is the "computer that waits" this whole Academy argues against; a machine whose files last while it sleeps is what makes a computer affordable for a bakery.
