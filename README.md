@@ -34,6 +34,27 @@ This bootcamp takes the ambient worker apart into **bricks** with written **cont
 
 It is the hands-on companion to [The AI Agent Factory, Second Edition](https://agentfactory.panaversity.org/). **You learn by building.** The book already says the worker is not the runtime ([2.3](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/worker-runtime-channel/)) and that you choose the foundation and build the professional layer ([32.1](https://agentfactory.panaversity.org/affordable-self-improving-ai-workers/choosing-the-foundation/the-foundation-not-the-platform/)). Its Chapter 38 made a worker ambient, its Chapter 39 kept it while its model changed, and its [Chapter 40, Composable AI Workers](https://agentfactory.panaversity.org/affordable-self-improving-ai-workers/ai-workers-from-bricks/overview/), explains this bootcamp's idea whole. Here you make it true in your own code, and test it.
 
+## Career Guide 2027: where this bootcamp can take you
+
+<a href="https://agentfactory.panaversity.org/career-guide/"><img src="assets/career-guide-2027.jpg" alt="Cover of the Career Guide 2027, Powerful Combinations for the AI Era: AI plus your field plus experience. An experienced professional, a young person with a laptop, and a parent with a child stand on a road that leads to a city at sunrise" width="720"></a>
+
+> **Make AI your foundation.**<br>
+> **Make domain expertise your specialization.**<br>
+> **Make experience your advantage.**<br>
+> **Make solving real problems your career.**
+
+Panaversity's free guide is for seasoned professionals, those starting their careers, and parents. Here it is in one minute:
+
+1. **What is changing.** AI now does the routine part of many jobs, and beginners feel it first. A degree alone is no longer enough, and neither is experience alone.
+2. **What to do about it.** Combine AI with a field you know well, then add experience.
+3. **How far to go.** Level 1 is using and managing AI in your own field, with no coding. It is for everyone. Level 2 is building AI that other people use.
+4. **Where it leads.** You can be excellent in your own profession, work with clients as an engineer, or start a company.
+5. **How to begin.** In 90 days, finish one small piece of work that another person uses. You can start free.
+
+**Where this bootcamp fits.** This bootcamp is **Level 2**, and not a starting point. You connect AI Workers to other workers, companies and customers. Come here after [Ambient AI Workers](https://github.com/panaversity/learn-ambient-ai-workers).
+
+**[Read the Career Guide](https://agentfactory.panaversity.org/career-guide/)** or **[download the PDF](https://agentfactory.panaversity.org/downloads/career-guide.pdf)** to share with family and friends.
+
 ## Why this bootcamp
 
 - **Your customers won't all want the same runtime.** One wants Claude and Anthropic's hosting; another wants its data and model calls on its own cloud account; a third wants the cheapest stack that passes. An FDE or founder who can move an ambient worker between runtimes, with the same reference day as evidence, can say yes to all three.
